@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D00000000000000000000001 /* iPhoneHandlerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000001 /* iPhoneHandlerApp.swift */; };
+		D00000000000000000000002 /* DeviceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002 /* DeviceMonitor.swift */; };
+		D00000000000000000000003 /* SettingsGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000003 /* SettingsGuide.swift */; };
+		D00000000000000000000004 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000004 /* RootTabView.swift */; };
+		D00000000000000000000005 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000005 /* UIComponents.swift */; };
+		D00000000000000000000006 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000006 /* DashboardView.swift */; };
+		D00000000000000000000007 /* BatteryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000007 /* BatteryView.swift */; };
+		D00000000000000000000008 /* SmoothnessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000008 /* SmoothnessView.swift */; };
+		D00000000000000000000009 /* StorageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000009 /* StorageView.swift */; };
+		D00000000000000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000010 /* SettingsView.swift */; };
+		D00000000000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* Assets.xcassets */; };
+		D00000000000000000000013 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* PrivacyInfo.xcprivacy */; };
+		D00000000000000000000014 /* StatusNotice.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* StatusNotice.swift */; };
+		D00000000000000000000012 /* StorageSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* StorageSnapshotTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B00000000000000000000009 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C00000000000000000000001;
+			remoteInfo = iPhoneHandler;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000001 /* iPhoneHandlerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneHandlerApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000002 /* DeviceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceMonitor.swift; sourceTree = "<group>"; };
+		A00000000000000000000003 /* SettingsGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsGuide.swift; sourceTree = "<group>"; };
+		A00000000000000000000004 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A00000000000000000000005 /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		A00000000000000000000006 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A00000000000000000000007 /* BatteryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryView.swift; sourceTree = "<group>"; };
+		A00000000000000000000008 /* SmoothnessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothnessView.swift; sourceTree = "<group>"; };
+		A00000000000000000000009 /* StorageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageView.swift; sourceTree = "<group>"; };
+		A00000000000000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A00000000000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000014 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A00000000000000000000015 /* StatusNotice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusNotice.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* StorageSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageSnapshotTests.swift; sourceTree = "<group>"; };
+		C00000000000000000000004 /* iPhoneHandler.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iPhoneHandler.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000005 /* iPhoneHandlerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iPhoneHandlerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F00000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F00000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000002 /* iPhoneHandler */,
+				B00000000000000000000006 /* Tests */,
+				B00000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B00000000000000000000002 /* iPhoneHandler */ = {
+			isa = PBXGroup;
+			path = iPhoneHandler;
+			sourceTree = "<group>";
+			children = (
+				B00000000000000000000003 /* App */,
+				B00000000000000000000004 /* Models */,
+				B00000000000000000000005 /* Views */,
+				B00000000000000000000008 /* Resources */,
+				A00000000000000000000013 /* Info.plist */,
+			);
+		};
+		B00000000000000000000003 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (A00000000000000000000001 /* iPhoneHandlerApp.swift */,); };
+		B00000000000000000000004 /* Models */ = {isa = PBXGroup; path = Models; sourceTree = "<group>"; children = (A00000000000000000000002 /* DeviceMonitor.swift */, A00000000000000000000003 /* SettingsGuide.swift */,); };
+		B00000000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			path = Views;
+			sourceTree = "<group>";
+			children = (
+				A00000000000000000000004 /* RootTabView.swift */,
+				A00000000000000000000005 /* UIComponents.swift */,
+				A00000000000000000000015 /* StatusNotice.swift */,
+				A00000000000000000000006 /* DashboardView.swift */,
+				A00000000000000000000007 /* BatteryView.swift */,
+				A00000000000000000000008 /* SmoothnessView.swift */,
+				A00000000000000000000009 /* StorageView.swift */,
+				A00000000000000000000010 /* SettingsView.swift */,
+			);
+		};
+		B00000000000000000000008 /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (A00000000000000000000011 /* Assets.xcassets */, A00000000000000000000014 /* PrivacyInfo.xcprivacy */,); };
+		B00000000000000000000006 /* Tests */ = {isa = PBXGroup; path = Tests; sourceTree = "<group>"; children = (A00000000000000000000012 /* StorageSnapshotTests.swift */,); };
+		B00000000000000000000007 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (C00000000000000000000004 /* iPhoneHandler.app */, C00000000000000000000005 /* iPhoneHandlerTests.xctest */,); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C00000000000000000000001 /* iPhoneHandler */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000000000000000000002 /* Build configuration list for PBXNativeTarget "iPhoneHandler" */;
+			buildPhases = (
+				F00000000000000000000003 /* Sources */,
+				F00000000000000000000001 /* Frameworks */,
+				F00000000000000000000004 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = iPhoneHandler;
+			productName = iPhoneHandler;
+			productReference = C00000000000000000000004 /* iPhoneHandler.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C00000000000000000000002 /* iPhoneHandlerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000000000000000000003 /* Build configuration list for PBXNativeTarget "iPhoneHandlerTests" */;
+			buildPhases = (
+				F00000000000000000000005 /* Sources */,
+				F00000000000000000000002 /* Frameworks */,
+				F00000000000000000000006 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (C00000000000000000000006 /* PBXTargetDependency */,);
+			name = iPhoneHandlerTests;
+			productName = iPhoneHandlerTests;
+			productReference = C00000000000000000000005 /* iPhoneHandlerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B00000000000000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					C00000000000000000000001 = {CreatedOnToolsVersion = 15.0; };
+					C00000000000000000000002 = {CreatedOnToolsVersion = 15.0; TestTargetID = C00000000000000000000001; };
+				};
+			};
+			buildConfigurationList = E00000000000000000000001 /* Build configuration list for PBXProject "iPhoneHandler" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = B00000000000000000000001;
+			productRefGroup = B00000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C00000000000000000000001 /* iPhoneHandler */,
+				C00000000000000000000002 /* iPhoneHandlerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F00000000000000000000004 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (D00000000000000000000011 /* Assets.xcassets in Resources */, D00000000000000000000013 /* PrivacyInfo.xcprivacy in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+		F00000000000000000000006 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F00000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000000000000000000001 /* iPhoneHandlerApp.swift in Sources */,
+				D00000000000000000000002 /* DeviceMonitor.swift in Sources */,
+				D00000000000000000000003 /* SettingsGuide.swift in Sources */,
+				D00000000000000000000004 /* RootTabView.swift in Sources */,
+				D00000000000000000000005 /* UIComponents.swift in Sources */,
+				D00000000000000000000014 /* StatusNotice.swift in Sources */,
+				D00000000000000000000006 /* DashboardView.swift in Sources */,
+				D00000000000000000000007 /* BatteryView.swift in Sources */,
+				D00000000000000000000008 /* SmoothnessView.swift in Sources */,
+				D00000000000000000000009 /* StorageView.swift in Sources */,
+				D00000000000000000000010 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (D00000000000000000000012 /* StorageSnapshotTests.swift in Sources */,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C00000000000000000000006 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = C00000000000000000000001 /* iPhoneHandler */; targetProxy = C00000000000000000000003 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E00000000000000000000004 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E00000000000000000000005 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E00000000000000000000006 /* Debug app */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhoneHandler/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arenaai.iphonehandler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		E00000000000000000000007 /* Release app */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhoneHandler/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arenaai.iphonehandler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E00000000000000000000008 /* Debug tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arenaai.iphonehandler.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneHandler.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneHandler";
+			};
+			name = Debug;
+		};
+		E00000000000000000000009 /* Release tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arenaai.iphonehandler.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneHandler.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneHandler";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E00000000000000000000001 /* Build configuration list for PBXProject "iPhoneHandler" */ = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000004 /* Debug project */, E00000000000000000000005 /* Release project */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E00000000000000000000002 /* Build configuration list for PBXNativeTarget "iPhoneHandler" */ = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000006 /* Debug app */, E00000000000000000000007 /* Release app */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E00000000000000000000003 /* Build configuration list for PBXNativeTarget "iPhoneHandlerTests" */ = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000008 /* Debug tests */, E00000000000000000000009 /* Release tests */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = B00000000000000000000009 /* Project object */;
+}
